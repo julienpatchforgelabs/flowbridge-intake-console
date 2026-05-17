@@ -1,0 +1,23 @@
+
+> flowbridge-intake-console@0.1.0 dev
+> next dev --port 3003
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3003
+- Network:       http://192.168.129.75:3003
+✓ Ready in 430ms
+Creating turbopack project {
+  dir: 'C:\\Users\\julie\\Desktop\\websites\\projects\\flowbridge-intake-console',
+  testMode: true
+}
+
+ GET / 200 in 1961ms (next.js: 1784ms, application-code: 177ms)
+ GET /api/dashboard 200 in 235ms (next.js: 219ms, application-code: 16ms)
+ GET / 200 in 40ms (next.js: 4ms, application-code: 36ms)
+ GET / 200 in 36ms (next.js: 3ms, application-code: 33ms)
+ GET /api/dashboard 200 in 8ms (next.js: 3ms, application-code: 4ms)
+ GET / 200 in 48ms (next.js: 3ms, application-code: 45ms)
+ GET / 200 in 50ms (next.js: 4ms, application-code: 47ms)
+ GET / 200 in 43ms (next.js: 3ms, application-code: 40ms)
+ GET / 200 in 67ms (next.js: 7ms, application-code: 60ms)
+ GET /api/dashboard 200 in 10ms (next.js: 4ms, application-code: 6ms)
